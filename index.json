@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T10:56:01Z",
+  "generated_at": "2026-12-01T18:29:06Z",
   "package_count": 5,
   "packages": [
     {
@@ -22,7 +22,7 @@
         "static_checks": {
           "status": "passed",
           "warnings": [],
-          "checked_at": "2026-11-30T10:55:59Z"
+          "checked_at": "2026-12-01T18:29:02Z"
         },
         "community_reports": {
           "total": 0,
@@ -72,7 +72,7 @@
         "static_checks": {
           "status": "passed",
           "warnings": [],
-          "checked_at": "2026-11-30T10:56:00Z"
+          "checked_at": "2026-12-01T18:29:04Z"
         },
         "community_reports": {
           "total": 0,
@@ -118,7 +118,7 @@
         "static_checks": {
           "status": "passed",
           "warnings": [],
-          "checked_at": "2026-11-30T10:55:58Z"
+          "checked_at": "2026-12-01T18:29:01Z"
         },
         "community_reports": {
           "total": 0,
@@ -157,7 +157,7 @@
         "static_checks": {
           "status": "passed",
           "warnings": [],
-          "checked_at": "2026-11-30T10:56:00Z"
+          "checked_at": "2026-12-01T18:29:05Z"
         },
         "community_reports": {
           "total": 0,
@@ -196,7 +196,7 @@
       "repo": "https://github.com/wynsyl1014/open-watch-cinema",
       "manifest_path": "miyu-package.yaml",
       "default_branch": "main",
-      "commit": "1dace2411b63c52cb56bfd927fd72f637e895eca",
+      "commit": "af0e243b09df4e26b47b745fafddc1b0adfd6585",
       "archived": false,
       "security": {
         "trust": "community",
@@ -204,7 +204,7 @@
         "static_checks": {
           "status": "passed",
           "warnings": [],
-          "checked_at": "2026-11-30T10:56:01Z"
+          "checked_at": "2026-12-01T18:29:06Z"
         },
         "community_reports": {
           "total": 0,
