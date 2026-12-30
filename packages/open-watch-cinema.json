@@ -4,7 +4,7 @@
   "source": {
     "repo": "https://github.com/wynsyl1014/open-watch-cinema",
     "default_branch": "main",
-    "commit": "af0e243b09df4e26b47b745fafddc1b0adfd6585",
+    "commit": "f0607c573b329225f719f989bdfcec5e69f0c7dc",
     "manifest_path": "miyu-package.yaml"
   },
   "security": {
@@ -13,7 +13,7 @@
     "static_checks": {
       "status": "passed",
       "warnings": [],
-      "checked_at": "2026-12-29T09:00:23Z"
+      "checked_at": "2026-12-30T08:55:24Z"
     },
     "community_reports": {
       "total": 0,
